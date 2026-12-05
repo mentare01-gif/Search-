@@ -81,3 +81,18 @@ input[type="submit"], button {
   margin: 11px 4px;
   padding: 0 16px;
   
+.advanced-btn {
+    background-color: #4d90fe;
+    color: white;
+    border: 1px solid #3079ed;
+    border-radius: 2px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.advanced-btn:hover {
+    background-color: #357ae8;
+    border-color: #2f5bb7;
+}
